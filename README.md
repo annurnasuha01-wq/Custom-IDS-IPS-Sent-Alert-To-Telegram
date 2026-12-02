@@ -149,10 +149,21 @@ All three attack types were tested and detected successfully. Each time, an aler
 | 2–3. Prepare username / password wordlists on Kali | `docs/screenshots/02_wordlist_users.png`, `03_wordlist_passwords.png` |
 | 4–5. Demo login page (code + browser view) | `docs/screenshots/04_demo_login_code.png`, `05_demo_login_page.png` |
 | 6. SSH attack running + detector console | `docs/screenshots/06_ssh_attack_and_ids_console.png` |
-| 7. SSH alerts on Telegram | `docs/screenshots/07_ssh_telegram_alerts.png` |
-| 8. Web login alerts on Telegram | `docs/screenshots/08_web_telegram_alerts.png` |
 | 9. RDP attack + detector console | `docs/screenshots/09_rdp_ids_console.png` |
-| 10. RDP alerts on Telegram | `docs/screenshots/10_rdp_telegram_alerts.png` |
+
+### 📱 Telegram alerts in action
+
+**SSH brute force detected:**
+
+![SSH Telegram alert](docs/screenshots/07_ssh_telegram_alerts.png)
+
+**Web login brute force detected:**
+
+![Web login Telegram alert](docs/screenshots/08_web_telegram_alerts.png)
+
+**RDP brute force detected:**
+
+![RDP Telegram alert](docs/screenshots/10_rdp_telegram_alerts.png)
 
 ---
 
@@ -171,7 +182,10 @@ This project was built **only for learning, in a private lab with virtual machin
 
 ---
 
-## 📄 Usage
+## 👤 Author & Usage
 
-This project is shared publicly so others can **read the code and learn from it**. Please do not copy it and present it as your own work, or use it commercially, without asking first.
+Developed by **Annur Nasuha**. GitHub: [@annurnasuha01-wq](https://github.com/annurnasuha01-wq)
 
+© 2026 Annur Nasuha. **All rights reserved.**
+
+This repository is shared to show the project. Please contact the author before reusing the code.
